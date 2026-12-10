@@ -88,26 +88,6 @@
     ]
   },
   {
-    "id": "dual-monitor-desk-mount-black",
-    "name": "Soporte de escritorio para dos monitores (negro)",
-    "price": "90000",
-    "description": "Soporte de escritorio negro para dos monitores: base con prensa, tubo vertical y dos brazos articulados con placas VESA.",
-    "photos": [
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-1.jpg",
-        "alt": "Soporte de escritorio para dos monitores (negro), foto 1 de 3"
-      },
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-2.jpg",
-        "alt": "Soporte de escritorio para dos monitores (negro), foto 2 de 3"
-      },
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-3.jpg",
-        "alt": "Soporte de escritorio para dos monitores (negro), foto 3 de 3"
-      }
-    ]
-  },
-  {
     "id": "igoma-bike-phone-bag",
     "name": "Bolso porta celular iGOMA para manubrio",
     "price": "25000",
@@ -172,22 +152,6 @@
       {
         "src": "/sales-photos/bike-wall-hanger/bike-wall-hanger-2.jpg",
         "alt": "Colgador de bicicleta para pared, foto 2 de 2"
-      }
-    ]
-  },
-  {
-    "id": "ps4-dualshock-4-phone-clip",
-    "name": "Control PS4 DualShock 4 con soporte para celular",
-    "price": "100000",
-    "description": "Control inalámbrico Sony DualShock 4 negro con soporte para celular y capuchones para los joysticks, listo para jugar en el celular.",
-    "photos": [
-      {
-        "src": "/sales-photos/ps4-dualshock-4-phone-clip/ps4-dualshock-4-phone-clip-1.jpg",
-        "alt": "Control PS4 DualShock 4 con soporte para celular, foto 1 de 2"
-      },
-      {
-        "src": "/sales-photos/ps4-dualshock-4-phone-clip/ps4-dualshock-4-phone-clip-2.jpg",
-        "alt": "Control PS4 DualShock 4 con soporte para celular, foto 2 de 2"
       }
     ]
   },
@@ -460,22 +424,6 @@
       {
         "src": "/sales-photos/llano-dual-camera-battery-charger/llano-dual-camera-battery-charger-2.jpg",
         "alt": "Cargador doble Llano para baterías de cámara, foto 2 de 2"
-      }
-    ]
-  },
-  {
-    "id": "logitech-k380-keyboard",
-    "name": "Teclado Logitech K380 multidispositivo (español)",
-    "price": "60000",
-    "description": "Teclado Bluetooth compacto gris oscuro que se conecta hasta con tres dispositivos (computador, celular, tablet) y cambia entre ellos con una tecla. Distribución en español, con su caja.",
-    "photos": [
-      {
-        "src": "/sales-photos/logitech-k380-keyboard/logitech-k380-keyboard-1.jpg",
-        "alt": "Teclado Logitech K380 multidispositivo (español), foto 1 de 2"
-      },
-      {
-        "src": "/sales-photos/logitech-k380-keyboard/logitech-k380-keyboard-2.jpg",
-        "alt": "Teclado Logitech K380 multidispositivo (español), foto 2 de 2"
       }
     ]
   },

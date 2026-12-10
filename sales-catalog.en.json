@@ -88,26 +88,6 @@
     ]
   },
   {
-    "id": "dual-monitor-desk-mount-black",
-    "name": "Dual monitor desk mount (black)",
-    "price": "90000",
-    "description": "Black desk mount for two monitors: clamp base, vertical pole and two articulated arms with VESA plates.",
-    "photos": [
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-1.jpg",
-        "alt": "Dual monitor desk mount (black), photo 1 of 3"
-      },
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-2.jpg",
-        "alt": "Dual monitor desk mount (black), photo 2 of 3"
-      },
-      {
-        "src": "/sales-photos/dual-monitor-desk-mount-black/dual-monitor-desk-mount-black-3.jpg",
-        "alt": "Dual monitor desk mount (black), photo 3 of 3"
-      }
-    ]
-  },
-  {
     "id": "igoma-bike-phone-bag",
     "name": "iGOMA handlebar phone bag",
     "price": "25000",
@@ -172,22 +152,6 @@
       {
         "src": "/sales-photos/bike-wall-hanger/bike-wall-hanger-2.jpg",
         "alt": "Bicycle wall hanger, photo 2 of 2"
-      }
-    ]
-  },
-  {
-    "id": "ps4-dualshock-4-phone-clip",
-    "name": "PS4 DualShock 4 controller with phone clip",
-    "price": "100000",
-    "description": "Black Sony DualShock 4 wireless controller with a phone clip mount and thumbstick grips, ready for mobile gaming.",
-    "photos": [
-      {
-        "src": "/sales-photos/ps4-dualshock-4-phone-clip/ps4-dualshock-4-phone-clip-1.jpg",
-        "alt": "PS4 DualShock 4 controller with phone clip, photo 1 of 2"
-      },
-      {
-        "src": "/sales-photos/ps4-dualshock-4-phone-clip/ps4-dualshock-4-phone-clip-2.jpg",
-        "alt": "PS4 DualShock 4 controller with phone clip, photo 2 of 2"
       }
     ]
   },
@@ -460,22 +424,6 @@
       {
         "src": "/sales-photos/llano-dual-camera-battery-charger/llano-dual-camera-battery-charger-2.jpg",
         "alt": "Llano dual camera battery fast charger, photo 2 of 2"
-      }
-    ]
-  },
-  {
-    "id": "logitech-k380-keyboard",
-    "name": "Logitech K380 multi-device keyboard (Spanish)",
-    "price": "60000",
-    "description": "Compact Bluetooth keyboard in dark grey that pairs with up to three devices (computer, phone, tablet) and switches with one key. Spanish layout, with its box.",
-    "photos": [
-      {
-        "src": "/sales-photos/logitech-k380-keyboard/logitech-k380-keyboard-1.jpg",
-        "alt": "Logitech K380 multi-device keyboard (Spanish), photo 1 of 2"
-      },
-      {
-        "src": "/sales-photos/logitech-k380-keyboard/logitech-k380-keyboard-2.jpg",
-        "alt": "Logitech K380 multi-device keyboard (Spanish), photo 2 of 2"
       }
     ]
   },
