@@ -584,6 +584,26 @@
     ]
   },
   {
+    "id": "ocarina-blue",
+    "name": "Blue ceramic 12-hole ocarina",
+    "price": "60000",
+    "description": "New and sealed. Glossy blue ceramic 12-hole ocarina with a Triforce-style emblem on the mouthpiece. Comes with a display stand, neck cord, protective carrying bag and a fingering chart / songbook.",
+    "photos": [
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-1.jpg",
+        "alt": "Blue ceramic 12-hole ocarina, photo 1 of 3"
+      },
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-2.jpg",
+        "alt": "Blue ceramic 12-hole ocarina, photo 2 of 3"
+      },
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-3.jpg",
+        "alt": "Blue ceramic 12-hole ocarina, photo 3 of 3"
+      }
+    ]
+  },
+  {
     "id": "jx-11-bluetooth-ring-remote",
     "name": "JX-11 Bluetooth ring remote for phones",
     "price": "35000",
@@ -820,6 +840,26 @@
       {
         "src": "/sales-photos/m2-ssd-256gb/m2-ssd-256gb-1.jpg",
         "alt": "256 GB M.2 SSD, photo 1 of 1"
+      }
+    ]
+  },
+  {
+    "id": "switch2-zelda-case",
+    "name": "Nintendo Switch 2 carrying case and screen protector (Zelda edition)",
+    "price": "250000",
+    "description": "New and sealed (Chinese-market version, box printed in Chinese). Official Nintendo Switch 2 carrying case from The Legend of Zelda 40th anniversary line: gold Triforce on the front of the black hard shell, Switch 2 logo over a Hyrule map print on the back, double zipper with pull loops, and a screen protector included.",
+    "photos": [
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-1.jpg",
+        "alt": "Nintendo Switch 2 carrying case and screen protector (Zelda edition), photo 1 of 3"
+      },
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-2.jpg",
+        "alt": "Nintendo Switch 2 carrying case and screen protector (Zelda edition), photo 2 of 3"
+      },
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-3.jpg",
+        "alt": "Nintendo Switch 2 carrying case and screen protector (Zelda edition), photo 3 of 3"
       }
     ]
   },
