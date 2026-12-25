@@ -1,21 +1,5 @@
 [
   {
-    "id": "cordless-handheld-vacuum-lt-101c",
-    "name": "Cordless handheld vacuum LT-101C",
-    "price": "40000",
-    "description": "Compact rechargeable handheld vacuum in black. Comes with a wide floor nozzle, a crevice tool with brush, the charging cable and its original box.",
-    "photos": [
-      {
-        "src": "/sales-photos/cordless-handheld-vacuum-lt-101c/cordless-handheld-vacuum-lt-101c-1.jpg",
-        "alt": "Cordless handheld vacuum LT-101C, photo 1 of 2"
-      },
-      {
-        "src": "/sales-photos/cordless-handheld-vacuum-lt-101c/cordless-handheld-vacuum-lt-101c-2.jpg",
-        "alt": "Cordless handheld vacuum LT-101C, photo 2 of 2"
-      }
-    ]
-  },
-  {
     "id": "logitech-g332-headset",
     "name": "Logitech G332 gaming headset",
     "price": "250000",
