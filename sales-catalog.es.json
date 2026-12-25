@@ -584,6 +584,26 @@
     ]
   },
   {
+    "id": "ocarina-blue",
+    "name": "Ocarina de cerámica azul de 12 agujeros",
+    "price": "60000",
+    "description": "Nueva y sellada. Ocarina de cerámica azul brillante de 12 agujeros con emblema estilo Trifuerza en la boquilla. Incluye soporte de exhibición, cordón para el cuello, estuche protector y tabla de digitación / cancionero.",
+    "photos": [
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-1.jpg",
+        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 1 de 3"
+      },
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-2.jpg",
+        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 2 de 3"
+      },
+      {
+        "src": "/sales-photos/ocarina-blue/ocarina-blue-3.jpg",
+        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 3 de 3"
+      }
+    ]
+  },
+  {
     "id": "jx-11-bluetooth-ring-remote",
     "name": "Control remoto en anillo JX-11 para celular",
     "price": "35000",
@@ -820,6 +840,26 @@
       {
         "src": "/sales-photos/m2-ssd-256gb/m2-ssd-256gb-1.jpg",
         "alt": "SSD M.2 de 256 GB, foto 1 de 1"
+      }
+    ]
+  },
+  {
+    "id": "switch2-zelda-case",
+    "name": "Estuche y protector de pantalla para Nintendo Switch 2 (edición Zelda)",
+    "price": "250000",
+    "description": "Nuevo y sellado (versión para el mercado chino, caja en chino). Estuche oficial para Nintendo Switch 2 de la línea 40 aniversario de The Legend of Zelda: Trifuerza dorada al frente de la carcasa rígida negra, logo de Switch 2 sobre un estampado del mapa de Hyrule atrás, doble cremallera con tiradores y protector de pantalla incluido.",
+    "photos": [
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-1.jpg",
+        "alt": "Estuche y protector de pantalla para Nintendo Switch 2 (edición Zelda), foto 1 de 3"
+      },
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-2.jpg",
+        "alt": "Estuche y protector de pantalla para Nintendo Switch 2 (edición Zelda), foto 2 de 3"
+      },
+      {
+        "src": "/sales-photos/switch2-zelda-case/switch2-zelda-case-3.jpg",
+        "alt": "Estuche y protector de pantalla para Nintendo Switch 2 (edición Zelda), foto 3 de 3"
       }
     ]
   },
