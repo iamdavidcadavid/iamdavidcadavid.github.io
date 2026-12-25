@@ -1,21 +1,5 @@
 [
   {
-    "id": "cordless-handheld-vacuum-lt-101c",
-    "name": "Aspiradora de mano inalámbrica LT-101C",
-    "price": "40000",
-    "description": "Aspiradora de mano recargable y compacta, color negro. Incluye boquilla ancha para pisos, boquilla estrecha con cepillo, cable de carga y su caja original.",
-    "photos": [
-      {
-        "src": "/sales-photos/cordless-handheld-vacuum-lt-101c/cordless-handheld-vacuum-lt-101c-1.jpg",
-        "alt": "Aspiradora de mano inalámbrica LT-101C, foto 1 de 2"
-      },
-      {
-        "src": "/sales-photos/cordless-handheld-vacuum-lt-101c/cordless-handheld-vacuum-lt-101c-2.jpg",
-        "alt": "Aspiradora de mano inalámbrica LT-101C, foto 2 de 2"
-      }
-    ]
-  },
-  {
     "id": "logitech-g332-headset",
     "name": "Audífonos gamer Logitech G332",
     "price": "250000",
