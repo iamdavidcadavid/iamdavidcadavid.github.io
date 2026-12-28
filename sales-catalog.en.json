@@ -348,34 +348,6 @@
     ]
   },
   {
-    "id": "lenovo-legion-go-bundle",
-    "name": "Lenovo Legion Go with case and accessories",
-    "price": "2600000",
-    "description": "Lenovo Legion Go handheld gaming PC with its Legion carrying case, a JSAUX anti-glare screen protector (boxed), thumbstick caps, a protective grip, stand and wrist straps.",
-    "photos": [
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-1.jpg",
-        "alt": "Lenovo Legion Go with case and accessories, photo 1 of 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-2.jpg",
-        "alt": "Lenovo Legion Go with case and accessories, photo 2 of 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-3.jpg",
-        "alt": "Lenovo Legion Go with case and accessories, photo 3 of 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-4.jpg",
-        "alt": "Lenovo Legion Go with case and accessories, photo 4 of 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-5.jpg",
-        "alt": "Lenovo Legion Go with case and accessories, photo 5 of 5"
-      }
-    ]
-  },
-  {
     "id": "bluetooth-audio-sunglasses",
     "name": "Bluetooth audio smart glasses",
     "price": "50000",
