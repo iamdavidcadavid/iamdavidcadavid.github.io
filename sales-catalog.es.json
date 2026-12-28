@@ -348,34 +348,6 @@
     ]
   },
   {
-    "id": "lenovo-legion-go-bundle",
-    "name": "Lenovo Legion Go con estuche y accesorios",
-    "price": "2600000",
-    "description": "Consola PC portátil Lenovo Legion Go con su estuche Legion, protector de pantalla antirreflejo JSAUX (en caja), capuchones para joysticks, carcasa protectora, soporte y correas.",
-    "photos": [
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-1.jpg",
-        "alt": "Lenovo Legion Go con estuche y accesorios, foto 1 de 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-2.jpg",
-        "alt": "Lenovo Legion Go con estuche y accesorios, foto 2 de 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-3.jpg",
-        "alt": "Lenovo Legion Go con estuche y accesorios, foto 3 de 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-4.jpg",
-        "alt": "Lenovo Legion Go con estuche y accesorios, foto 4 de 5"
-      },
-      {
-        "src": "/sales-photos/lenovo-legion-go-bundle/lenovo-legion-go-bundle-5.jpg",
-        "alt": "Lenovo Legion Go con estuche y accesorios, foto 5 de 5"
-      }
-    ]
-  },
-  {
     "id": "bluetooth-audio-sunglasses",
     "name": "Gafas inteligentes con audio Bluetooth",
     "price": "50000",
