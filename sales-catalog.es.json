@@ -556,26 +556,6 @@
     ]
   },
   {
-    "id": "ocarina-blue",
-    "name": "Ocarina de cerámica azul de 12 agujeros",
-    "price": "60000",
-    "description": "Nueva y sellada. Ocarina de cerámica azul brillante de 12 agujeros con emblema estilo Trifuerza en la boquilla. Incluye soporte de exhibición, cordón para el cuello, estuche protector y tabla de digitación / cancionero.",
-    "photos": [
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-1.jpg",
-        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 1 de 3"
-      },
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-2.jpg",
-        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 2 de 3"
-      },
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-3.jpg",
-        "alt": "Ocarina de cerámica azul de 12 agujeros, foto 3 de 3"
-      }
-    ]
-  },
-  {
     "id": "jx-11-bluetooth-ring-remote",
     "name": "Control remoto en anillo JX-11 para celular",
     "price": "35000",
