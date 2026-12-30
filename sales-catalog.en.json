@@ -556,26 +556,6 @@
     ]
   },
   {
-    "id": "ocarina-blue",
-    "name": "Blue ceramic 12-hole ocarina",
-    "price": "60000",
-    "description": "New and sealed. Glossy blue ceramic 12-hole ocarina with a Triforce-style emblem on the mouthpiece. Comes with a display stand, neck cord, protective carrying bag and a fingering chart / songbook.",
-    "photos": [
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-1.jpg",
-        "alt": "Blue ceramic 12-hole ocarina, photo 1 of 3"
-      },
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-2.jpg",
-        "alt": "Blue ceramic 12-hole ocarina, photo 2 of 3"
-      },
-      {
-        "src": "/sales-photos/ocarina-blue/ocarina-blue-3.jpg",
-        "alt": "Blue ceramic 12-hole ocarina, photo 3 of 3"
-      }
-    ]
-  },
-  {
     "id": "jx-11-bluetooth-ring-remote",
     "name": "JX-11 Bluetooth ring remote for phones",
     "price": "35000",
